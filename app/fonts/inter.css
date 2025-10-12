@@ -1,0 +1,74 @@
+/* Inter Font CSS Variables */
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("./Inter-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("./Inter-Medium.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("./Inter-SemiBold.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("./Inter-Bold.ttf") format("truetype");
+}
+
+/* CSS Variables for Inter font weights */
+:root {
+  --font-inter-thin: 100;
+  --font-inter-extralight: 200;
+  --font-inter-light: 300;
+  --font-inter-regular: 400;
+  --font-inter-medium: 500;
+  --font-inter-semibold: 600;
+  --font-inter-bold: 700;
+  --font-inter-extrabold: 800;
+  --font-inter-black: 900;
+}
+
+/* Utility classes for Inter font weights */
+.font-inter-thin {
+  font-weight: var(--font-inter-thin);
+}
+.font-inter-extralight {
+  font-weight: var(--font-inter-extralight);
+}
+.font-inter-light {
+  font-weight: var(--font-inter-light);
+}
+.font-inter-regular {
+  font-weight: var(--font-inter-regular);
+}
+.font-inter-medium {
+  font-weight: var(--font-inter-medium);
+}
+.font-inter-semibold {
+  font-weight: var(--font-inter-semibold);
+}
+.font-inter-bold {
+  font-weight: var(--font-inter-bold);
+}
+.font-inter-extrabold {
+  font-weight: var(--font-inter-extrabold);
+}
+.font-inter-black {
+  font-weight: var(--font-inter-black);
+}
