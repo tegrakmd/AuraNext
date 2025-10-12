@@ -1,5 +1,5 @@
 import Image from "next/image";
-import cover from "../../public/workSpcae.jpg";
+import cover from "../../public/workSpcae.webp";
 export function Cover() {
   return (
     <div>

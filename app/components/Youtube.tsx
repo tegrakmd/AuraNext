@@ -14,7 +14,7 @@ interface YoutubeItem {
 const YoutubeData: YoutubeItem[] = [
   {
     profil: "/tegrakmd.webp",
-    coverImage: "/webdesign.png",
+    coverImage: "/webdesign.webp",
     title: "Latest Video",
     Description: "Find my blog,stack, and more !",
     link: "www.instagram.com",
