@@ -8,7 +8,6 @@ Un portfolio moderne et responsive développé avec Next.js 15, TypeScript et Ta
 - 📱 Design responsive
 - 🌙 Support du thème sombre/clair
 - ⚡ Performance optimisée avec Next.js 15
-- 🎵 Galerie de musique intégrée
 - 📧 Formulaire de contact
 - 🔧 Composants UI réutilisables
 
@@ -17,7 +16,7 @@ Un portfolio moderne et responsive développé avec Next.js 15, TypeScript et Ta
 - **Framework** : Next.js 15.5.4
 - **Language** : TypeScript
 - **Styling** : Tailwind CSS 4
-- **UI Components** : Radix UI
+- **UI Components** : Shadcn and TailArk
 - **Icons** : Lucide React
 - **Fonts** : Inter
 
