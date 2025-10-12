@@ -6,7 +6,7 @@ Un portfolio moderne et responsive développé avec Next.js 15, TypeScript et Ta
 
 - 🎨 Interface moderne avec Tailwind CSS
 - 📱 Design responsive
-- 🌙 Support du thème sombre/clair
+- 🌙 Support du thème sombre
 - ⚡ Performance optimisée avec Next.js 15
 - 📧 Formulaire de contact
 - 🔧 Composants UI réutilisables
@@ -95,9 +95,9 @@ Ce projet est sous licence MIT. Voir le fichier `LICENSE` pour plus de détails.
 
 ## 📞 Contact
 
-- **Portfolio** : [Votre site portfolio](https://votre-portfolio.com)
+- **Portfolio** : [Visite:](https://nextupd.netlify.app/)
 - **GitHub** : [@tegrakmd](https://github.com/tegrakmd)
-- **Email** : votre.email@example.com
+- **Email** : tegrakamanda@gmail.com
 
 ---
 
