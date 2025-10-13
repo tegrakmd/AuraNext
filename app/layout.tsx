@@ -4,6 +4,7 @@ import "./globals.css";
 import "./fonts/inter.css";
 import { ThemeWrapper } from "./components/ThemeWrapper";
 import { cn } from "@/lib/utils";
+import { Analytics } from "@vercel/analytics/next";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -104,6 +105,7 @@ export default function RootLayout({
         <ThemeWrapper>
           <div className="from-muted/50 to-background  no-scrollbar  ">
             {children}
+            <Analytics />
           </div>
         </ThemeWrapper>
       </body>
