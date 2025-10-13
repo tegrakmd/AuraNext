@@ -17,9 +17,9 @@ const InstaData: InstaItem[] = [
   {
     profil: "/tegrakmd.webp",
     images: [
-      "/webdesign.png",
+      "/webdesign.webp",
       "/godlike.webp",
-      "/cover.jpeg",
+      "/cover.webp",
       "/canva.webp",
       "/tegrakmd.webp",
     ],
