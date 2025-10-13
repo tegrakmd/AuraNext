@@ -2,13 +2,13 @@ globalThis.__BUILD_MANIFEST = {
   "pages": {
     "/_app": [
       "static/chunks/bd95e149251277ff.js",
-      "static/chunks/da215c30c883550a.js",
-      "static/chunks/turbopack-625d7c05be04a88c.js"
+      "static/chunks/a20b4e48553d5af5.js",
+      "static/chunks/turbopack-1b4b045b2d25cb32.js"
     ],
     "/_error": [
       "static/chunks/e98037624ff2044f.js",
-      "static/chunks/da215c30c883550a.js",
-      "static/chunks/turbopack-a0e7e5a0d911b1f8.js"
+      "static/chunks/a20b4e48553d5af5.js",
+      "static/chunks/turbopack-b5d7ce1985de76fa.js"
     ]
   },
   "devFiles": [],

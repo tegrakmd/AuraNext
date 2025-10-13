@@ -44,10 +44,12 @@ export function YoutubeLast() {
               <div className="aspect-video w-full rounded-md  bg-input relative overflow-hidden flex items-center justify-between">
                 <Image
                   src={youtubeA.coverImage}
-                  alt="cover"
+                  alt="Latest Video - YouTube Channel"
                   width={1035}
-                  height={1035}
+                  height={580}
                   className="size-full object-cover inset-0 absolute z-[0] hover:scale-105 cursor-pointer transition"
+                  placeholder="blur"
+                  blurDataURL="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAABAAEDASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAAAAv/xAAUEAEAAAAAAAAAAAAAAAAAAAAA/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAX/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwCdABmX/9k="
                 />
                 <div className="inset-0 absolute z-10 bg-background/20 transition  hover:bg-background/10 cursor-pointer"></div>
               </div>

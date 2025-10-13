@@ -1,8 +1,8 @@
 import { Avatar } from "@/components/ui/avatar";
 import { Card, CardContent } from "@/components/ui/card";
 import Link from "next/link";
-//
 import { Umbrella, TreePine, Droplets, LucideIcon } from "lucide-react";
+import { memo } from "react";
 // ========= Data =========== //
 // ========= Data =========== //
 interface GroupAItem {
@@ -31,24 +31,24 @@ const GroupAdata: GroupAItem[] = [
     link: "www.instagram.com",
   },
 ];
-export function GroupA() {
+const GroupA = memo(() => {
   return (
     <div className="mt-4 space-y-4">
-      {GroupAdata.map((groupA, index) => {
+      {GroupAdata.map((groupA) => {
         const IconComponent = groupA.Icon;
         return (
           <Card
-            key={index}
-            className="rounded-[12px] bg-input/30 p-4 border shadow-none ">
-            <Link href="/">
+            key={groupA.title}
+            className="rounded-[12px] bg-input/30 p-4 border shadow-none hover:bg-input/40 transition-colors">
+            <Link href={groupA.link} aria-label={`Visit ${groupA.title}`}>
               <CardContent className="p-0">
                 <div className="flex items-center gap-x-3 w-full">
-                  <Avatar className="rounded-full flex bg-input/30 border size-10  items-center justify-center bg-gradient-to-t from-input/90">
-                    <IconComponent className="w-5 h-5" />
+                  <Avatar className="rounded-full flex bg-input/30 border size-10 items-center justify-center bg-gradient-to-t from-input/90">
+                    <IconComponent className="w-5 h-5" aria-hidden="true" />
                   </Avatar>
                   <div className="space-y-0.5 text-xs">
                     <h2 className="font-semibold text-sm">{groupA.title}</h2>
-                    <p className="text-muted-foreground ">
+                    <p className="text-muted-foreground">
                       {groupA.Description}
                     </p>
                   </div>
@@ -60,4 +60,8 @@ export function GroupA() {
       })}
     </div>
   );
-}
+});
+
+GroupA.displayName = "GroupA";
+
+export { GroupA };

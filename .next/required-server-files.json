@@ -52,12 +52,13 @@
       "loaderFile": "",
       "domains": [],
       "disableStaticImages": false,
-      "minimumCacheTTL": 60,
+      "minimumCacheTTL": 31536000,
       "formats": [
-        "image/webp"
+        "image/webp",
+        "image/avif"
       ],
       "dangerouslyAllowSVG": false,
-      "contentSecurityPolicy": "script-src 'none'; frame-src 'none'; sandbox;",
+      "contentSecurityPolicy": "default-src 'self'; script-src 'none'; sandbox;",
       "contentDispositionType": "attachment",
       "remotePatterns": [],
       "unoptimized": false
@@ -205,6 +206,8 @@
       "optimizeRouterScrolling": false,
       "optimizePackageImports": [
         "lucide-react",
+        "@radix-ui/react-avatar",
+        "@radix-ui/react-dialog",
         "date-fns",
         "lodash-es",
         "ramda",

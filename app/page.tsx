@@ -31,7 +31,6 @@ export default function Home() {
         <YoutubeLast />
         <Coffee />
         <Insta />
-        <Coffee />
         <Stack />
         <Cta />
         <IntegrationsSection />
