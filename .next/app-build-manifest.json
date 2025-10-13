@@ -1,24 +1,28 @@
 {
   "pages": {
+    "/_not-found/page": [
+      "static/chunks/48796fcff804b0d1.js",
+      "static/chunks/2298bc66cf7be31b.js",
+      "static/chunks/f71a7f504cfb5bd6.css",
+      "static/chunks/316ddaf71c7a7ff4.js",
+      "static/chunks/5ce3651dc4f2e270.js",
+      "static/chunks/b537127311956696.js",
+      "static/chunks/eb9a360d80df2c4b.js",
+      "static/chunks/8dbf388075bac81e.js",
+      "static/chunks/turbopack-fc33de9ff7331037.js"
+    ],
     "/page": [
-      "static/chunks/f7813_next_dist_ca7a46cf._.js",
-      "static/chunks/app_favicon_ico_mjs_09619851._.js",
-      "static/chunks/[root-of-the-server]__310d5fea._.css",
-      "static/chunks/_af9a8743._.js",
-      "static/chunks/app_layout_tsx_3c6291f6._.js",
-      "static/chunks/f7813_next_dist_client_components_builtin_global-error_11b5acdf.js",
-      "static/chunks/node_modules__pnpm_97d0f58b._.js",
-      "static/chunks/src_e03acce4._.js",
-      "static/chunks/app_page_tsx_11b5acdf._.js",
-      "static/chunks/[turbopack]_browser_dev_hmr-client_hmr-client_ts_be2445a1._.js",
-      "static/chunks/f7813_next_dist_compiled_react-dom_8262c337._.js",
-      "static/chunks/f7813_next_dist_compiled_next-devtools_index_a13d571c.js",
-      "static/chunks/f7813_next_dist_compiled_2235c785._.js",
-      "static/chunks/f7813_next_dist_client_7d63aa88._.js",
-      "static/chunks/f7813_next_dist_55b9482d._.js",
-      "static/chunks/69652_@swc_helpers_cjs_77b72907._.js",
-      "static/chunks/_a0ff3932._.js",
-      "static/chunks/turbopack-_2e1838c7._.js"
+      "static/chunks/48796fcff804b0d1.js",
+      "static/chunks/2298bc66cf7be31b.js",
+      "static/chunks/f71a7f504cfb5bd6.css",
+      "static/chunks/316ddaf71c7a7ff4.js",
+      "static/chunks/48796fcff804b0d1.js",
+      "static/chunks/9528766da0e19f32.js",
+      "static/chunks/5ce3651dc4f2e270.js",
+      "static/chunks/b537127311956696.js",
+      "static/chunks/eb9a360d80df2c4b.js",
+      "static/chunks/8dbf388075bac81e.js",
+      "static/chunks/turbopack-fc33de9ff7331037.js"
     ]
   }
 }
