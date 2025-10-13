@@ -64,7 +64,7 @@ export function Insta() {
                         <Image
                           src={imageSrc}
                           alt={`${InstaA.title} - Image ${i + 1}`}
-                          className="w-full h-full object-cover inset-0 absolute z-[1] hover:scale-105 cursor-pointer transition"
+                          className="w-full h-full object-cover inset-0 absolute z-[1] hover:scale-105 cursor-pointer transition pointer-events-none"
                           width={1035}
                           height={1035}
                         />
