@@ -26,7 +26,7 @@ export function GridPattern({
     <svg
       aria-hidden="true"
       className={cn(
-        "pointer-events-none absolute z-[0] inset-0 h-full w-full fill-gray-400/10 stroke-gray-400/10 hidden md:block",
+        "pointer-events-none absolute z-[1] inset-0 h-full w-full fill-gray-400/10 stroke-gray-400/10 hidden md:block",
         className
       )}
       {...props}>

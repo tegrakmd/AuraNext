@@ -6,10 +6,17 @@
     "dev": "next dev --turbopack",
     "build": "next build --turbopack",
     "start": "next start",
-    "lint": "eslint",
-    "analyze": "ANALYZE=true npm run build",
+    "lint": "eslint . --ext .ts,.tsx,.js,.jsx",
+    "lint:fix": "eslint . --ext .ts,.tsx,.js,.jsx --fix",
     "type-check": "tsc --noEmit",
-    "build:analyze": "cross-env ANALYZE=true next build"
+    "type-check:watch": "tsc --noEmit --watch",
+    "type-check:strict": "tsc --noEmit --strict",
+    "analyze": "ANALYZE=true npm run build",
+    "build:analyze": "cross-env ANALYZE=true next build",
+    "check-all": "npm run type-check && npm run lint",
+    "pre-commit": "npm run check-all",
+    "clean": "rm -rf .next out dist",
+    "clean:all": "npm run clean && rm -rf node_modules && npm install"
   },
   "dependencies": {
     "@radix-ui/react-avatar": "^1.1.10",

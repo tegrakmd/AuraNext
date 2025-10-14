@@ -27,7 +27,7 @@ export default function Home() {
         <IntegrationsSection />
         <GetFree />
       </Integlayout>
-      <div className="bg-gradient-to-t from-background/80 h-300 fixed bottom-0 inset-x-0 mx-auto z-0 "></div>
+      <div className="bg-gradient-to-t from-background/80 h-300 fixed bottom-0 inset-x-0 mx-auto z-[1] "></div>
     </div>
   );
 }

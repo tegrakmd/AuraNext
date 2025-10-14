@@ -1,0 +1,28 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    // Development specific options
+    "sourceMap": true,
+    "removeComments": false,
+
+    // More lenient checking for development
+    "noUnusedLocals": false,
+    "noUnusedParameters": false,
+
+    // Enable watch mode optimizations
+    "assumeChangesOnlyAffectDirectDependencies": false,
+    "disableSourceOfProjectReferenceRedirect": false,
+
+    // Better debugging
+    "preserveConstEnums": true,
+    "preserveValueImports": true
+  },
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    "src/**/*",
+    "app/**/*"
+  ]
+}
